@@ -1,0 +1,91 @@
+/* Загальні стилі */
+* {
+    box-sizing: border-box; /* в ширину width та висоту height елемента враховуються рамки border та відступи padding */
+}
+
+.app {
+    font-family: Verdana,Geneva,sans-serif; 
+	position:relative;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.arbuz{
+    background-image: url(../img/1.jpg);
+        color: #ffffff;
+
+}
+
+.banan{
+    background-image: url(../img/2.jpg);
+    color: #ffffff;
+
+}
+
+.pomidor{
+    background-image: url(../img/5.jpg);
+    color: #ffffff;
+}
+
+.persik{
+    background-image: url(../img/4.jpg);
+    color: #ffffff;
+}
+
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 70px;
+}
+
+.tab {
+    border: 1px solid gainsboro;
+    background-color: white;
+    padding: 20px;
+    color: dimgray; 
+    font-size: 14px;
+    cursor: pointer;
+}
+.tab:hover{
+    background-color:blue;
+    color:white;
+}
+
+.tabs-active {
+    border-top: 2px solid royalBlue;
+    color: royalBlue;
+}
+
+
+.center {
+    
+}
+
+.a1{
+    width:120px;
+    height:180px;
+}
+
+.tovar{
+    border:2px solid black;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+.gallery{
+    display: flex;
+}
+
+.apple{
+    color: #000000;
+    
+}
